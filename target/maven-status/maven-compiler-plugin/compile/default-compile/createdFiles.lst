@@ -1,0 +1,6 @@
+com\as\ragpipeline\KeywordExtractor.class
+com\as\ragpipeline\PDFTextExtractor.class
+com\as\ragpipeline\ChunkManager.class
+com\mycompany\ragpipeline\RAGPipeline.class
+com\mycompany\ragpipeline\RAGPipeline$1.class
+com\as\ragpipeline\TFIDFProcessor.class
